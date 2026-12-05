@@ -4,8 +4,7 @@ const port=process.env.PORT || 3000;
 
 app.use(express.static("frontend"));
 
-console.log("I'm in server.js");
-console.log("I'm in space");
+
 app.listen(port,function(){
     console.log("Server is running on port: http://localhost:"+port);
 });
